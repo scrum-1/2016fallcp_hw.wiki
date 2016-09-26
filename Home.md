@@ -1,5 +1,6 @@
 Welcome to the 2016fallcp_hw wiki!
 
+#W3
 <pre>
 content = open("2016fallcpb.txt").read()
 result = content.splitlines()
